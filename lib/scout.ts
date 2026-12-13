@@ -226,23 +226,20 @@ export async function runScout(emit: Emit, opts: { skip?: Set<string> } = {}): P
     log(`writer.llm · gemini · ${picks.length} summaries (real API)`);
     let ok = 0;
     let failed = 0;
-    const queue = [...picks];
-    const worker = async () => {
-      for (;;) {
-        const p = queue.shift();
-        if (!p) return;
-        try {
-          const why = await llmSummary(p);
-          ok += 1;
-          emit({ type: "pick-update", id: p.id, why, whyBy: "llm" });
-        } catch (e) {
-          failed += 1;
-          const why = e instanceof Error ? ` · ${e.message}` : "";
-          emit({ type: "log", text: `✗ gemini skip${why} · "${p.title.slice(0, 42)}…" (template retained)` });
-        }
+    // free tier allows ~15 requests/minute; pace sequential calls to stay under it
+    for (let i = 0; i < picks.length; i += 1) {
+      if (i > 0) await new Promise((r) => setTimeout(r, 1700));
+      const p = picks[i];
+      try {
+        const why = await llmSummary(p);
+        ok += 1;
+        emit({ type: "pick-update", id: p.id, why, whyBy: "llm" });
+      } catch (e) {
+        failed += 1;
+        const why = e instanceof Error ? ` · ${e.message}` : "";
+        emit({ type: "log", text: `✗ gemini skip${why} · "${p.title.slice(0, 42)}…" (template retained)` });
       }
-    };
-    await Promise.all([worker(), worker(), worker()]);
+    }
     log(`writer.llm done · ${ok} ai summaries · ${failed} template fallback`);
     step(4, "done", `${ok}/${picks.length} ai summaries`);
   }
