@@ -80,7 +80,12 @@ Open [http://localhost:3111](http://localhost:3111). The scout runs automaticall
 
 The owner panel lives at your own secret slug: set `OWNER_PATH` and `OWNER_KEY` in `.env.local`, then open `http://localhost:3111/<OWNER_PATH>`.
 
-## Environment variables
+## Configuration
+
+Everything is configured through the environment — [`.env.example`](.env.example) carries the placeholders.
+
+<details>
+<summary><b>Environment variables</b> — click to expand</summary>
 
 | Variable | Required | Used for |
 |---|---|---|
@@ -96,7 +101,14 @@ The owner panel lives at your own secret slug: set `OWNER_PATH` and `OWNER_KEY` 
 | `UPSTASH_REDIS_REST_URL` | Production | Persistent cert library and digest history |
 | `UPSTASH_REDIS_REST_TOKEN` | Production | Same as above |
 
+</details>
+
 ## Deploying
+
+Ships on Vercel: serverless functions, CDN caching and a daily cron.
+
+<details>
+<summary><b>Deploy on Vercel</b> — env, cron and persistence</summary>
 
 1. Import the repository on [Vercel](https://vercel.com/new) and add the environment variables above.
 2. The daily cron is declared in `vercel.json` (`30 3 * * *` — 03:30 UTC, 9:00 AM IST) and authenticates with `CRON_SECRET`.
@@ -104,7 +116,12 @@ The owner panel lives at your own secret slug: set `OWNER_PATH` and `OWNER_KEY` 
 4. On Resend's free plan without a verified domain, `MAIL_TO` must be the account's own address.
 5. Security headers are applied by `next.config.mjs` in production builds — no extra configuration needed.
 
+</details>
+
 ## Project structure
+
+<details>
+<summary><b>Folder layout</b> — click to expand</summary>
 
 ```
 app/
@@ -130,14 +147,24 @@ docs/                       # banner, architecture, screenshots
 vercel.json                 # daily cron
 ```
 
+</details>
+
 ## Security
 
 - **No secrets in the repository.** Everything is read from the environment; `.env.example` carries placeholders only.
-- **Owner access** uses a timing-safe SHA-256 token comparison, an HttpOnly `SameSite=Lax` cookie, and a 5-attempt / 10-minute lockout per IP.
-- **`/owner` is always a 404.** The real panel sits behind a secret slug and is marked `X-Robots-Tag: noindex`.
+- **Owner panel** sits behind a secret slug, a timing-safe key check, an HttpOnly cookie and a login rate limit — `/owner` is always a 404.
 - **Digest endpoint** requires the owner cookie or a `CRON_SECRET` bearer token, plus a same-origin check on POST.
 - **Production headers** include CSP, HSTS, `frame-ancestors 'none'`, `nosniff`, and strict referrer / permissions policies.
-- **Cert enrichment fetches** block localhost and private network ranges and time out after 12 seconds.
+
+<details>
+<summary><b>Full security notes</b> — click to expand</summary>
+
+- Owner access uses a timing-safe SHA-256 token comparison and a 5-attempt / 10-minute lockout per IP.
+- The real panel sits behind a secret slug and is marked `X-Robots-Tag: noindex`.
+- Cert enrichment fetches block localhost and private network ranges and time out after 12 seconds.
+- Failures return calm error states; internals and credentials are never echoed to the client.
+
+</details>
 
 ## Limitations
 
