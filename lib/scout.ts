@@ -235,9 +235,10 @@ export async function runScout(emit: Emit, opts: { skip?: Set<string> } = {}): P
           const why = await llmSummary(p);
           ok += 1;
           emit({ type: "pick-update", id: p.id, why, whyBy: "llm" });
-        } catch {
+        } catch (e) {
           failed += 1;
-          emit({ type: "log", text: `✗ gemini skip · "${p.title.slice(0, 42)}…" (template retained)` });
+          const why = e instanceof Error ? ` · ${e.message}` : "";
+          emit({ type: "log", text: `✗ gemini skip${why} · "${p.title.slice(0, 42)}…" (template retained)` });
         }
       }
     };

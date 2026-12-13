@@ -35,20 +35,26 @@ export async function llmSummary(item: RawItem): Promise<string> {
     .filter(Boolean)
     .join("\n");
 
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: SYSTEM }] },
-        contents: [{ role: "user", parts: [{ text: facts }] }],
-        generationConfig: { temperature: 0.65, maxOutputTokens: 220 },
-      }),
-      signal: AbortSignal.timeout(15000),
-    }
-  );
-  if (!res.ok) throw new Error(`gemini ${res.status}`);
+  let res: Response;
+  for (let attempt = 1; ; attempt += 1) {
+    res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: SYSTEM }] },
+          contents: [{ role: "user", parts: [{ text: facts }] }],
+          generationConfig: { temperature: 0.65, maxOutputTokens: 220 },
+        }),
+        signal: AbortSignal.timeout(15000),
+      }
+    );
+    if (res.ok) break;
+    const retryable = res.status === 429 || res.status >= 500;
+    if (!retryable || attempt >= 3) throw new Error(`gemini ${res.status}`);
+    await new Promise((r) => setTimeout(r, 1200 * attempt));
+  }
   const data = await res.json();
   const text: string | undefined = data?.candidates?.[0]?.content?.parts
     ?.map((p: { text?: string }) => p.text ?? "")
