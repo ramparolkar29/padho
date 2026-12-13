@@ -1,0 +1,53 @@
+[
+ {
+  "id": "8c0ede9e-d400-4c7f-a157-70cdf10c1807",
+  "url": "https://skillsforall.com/course/introduction-to-cybersecurity",
+  "title": "Introduction to Cybersecurity",
+  "host": "netacad.com",
+  "domain": "Cyber Security",
+  "tags": [
+   "cybersecurity",
+   "basics",
+   "digital safety",
+   "networking"
+  ],
+  "summary": "Ye course cybersecurity ke basics sikhata hai taaki aap apni digital life secure kar sakein aur companies ke samne aane wali security challenges ko samajh sakein. Basics clear karne ke liye har topic ke notes zaroor banayein.",
+  "level": "beginner",
+  "whyBy": "llm",
+  "addedAt": 1797164764749
+ },
+ {
+  "id": "59f31722-68af-4aa9-881d-f592f411d5d3",
+  "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+  "title": "Data Analysis with Python",
+  "host": "freecodecamp.org",
+  "domain": "Data Science",
+  "tags": [
+   "python",
+   "data-analysis",
+   "pandas",
+   "numpy"
+  ],
+  "summary": "Ye course Python ka use karke data analysis sikhata hai. Isme libraries jaise NumPy, Pandas, aur Matplotlib cover hoti hain. Pura course free hai aur practice ke liye projects bhi milte hain. Consistency maintain karne ke liye rozana thoda code likhna shuru karein.",
+  "level": "beginner",
+  "whyBy": "llm",
+  "addedAt": 1797164763387
+ },
+ {
+  "id": "15363513-a975-4712-bda5-945cc6ae551d",
+  "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/",
+  "title": "Machine Learning with Python",
+  "host": "freecodecamp.org",
+  "domain": "AI / ML",
+  "tags": [
+   "python",
+   "machine learning",
+   "coding",
+   "data science"
+  ],
+  "summary": "Is course mein tum Python ka use karke machine learning ke concepts seekh sakte ho. Ye platform bilkul free hai aur practice ke liye hands-on projects provide karta hai. Regular coding practice karte raho taaki concepts jaldi clear ho sakein.",
+  "level": "beginner",
+  "whyBy": "llm",
+  "addedAt": 1797164761385
+ }
+]

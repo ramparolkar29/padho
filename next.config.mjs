@@ -29,6 +29,9 @@ if (process.env.NODE_ENV === "production") {
 const nextConfig = {
   devIndicators: false,
   poweredByHeader: false,
+  outputFileTracingIncludes: {
+    "/api/certs": ["./data/certs.json"],
+  },
   async headers() {
     return [
       { source: "/(.*)", headers: securityHeaders },
