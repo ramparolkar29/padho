@@ -10,6 +10,7 @@
     <img src="https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white" alt="TypeScript 5" />
     <a href="https://padho-chi.vercel.app"><img src="https://img.shields.io/badge/live-padho--chi.vercel.app-e0613e?logo=vercel&logoColor=white" alt="Live" /></a>
     <img src="https://img.shields.io/badge/Gemini-summaries-4285f4?logo=google&logoColor=white" alt="Gemini" />
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License" />
   </p>
 
   <p>
@@ -146,4 +147,4 @@ vercel.json                 # daily cron
 
 ## License
 
-Personal project — the source is public for learning and inspiration. No license is granted for reuse or redistribution.
+MIT — see [LICENSE](LICENSE). Use it, fork it, build on it; just keep the copyright notice and license text with copies.
