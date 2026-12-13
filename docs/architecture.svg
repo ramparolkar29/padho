@@ -22,68 +22,68 @@
 
   <!-- pipeline -->
   <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
-    <rect x="52" y="90" width="220" height="92" rx="10" fill="#e4f4ec" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="68" y="124" font-size="17" font-weight="700" fill="#17150f">scouts</text>
-    <text x="256" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">01</text>
-    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">
-      <text x="68" y="146">dev.to · microsoft learn</text>
-      <text x="68" y="164">hugging face · freecodecamp</text>
+    <rect x="52" y="90" width="210" height="92" rx="10" fill="#e4f4ec" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="66" y="124" font-size="17" font-weight="700" fill="#17150f">scouts</text>
+    <text x="246" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">01</text>
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#4a4339">
+      <text x="66" y="147">dev.to · microsoft learn</text>
+      <text x="66" y="165">hugging face · freecodecamp</text>
     </g>
 
-    <rect x="302" y="90" width="160" height="92" rx="10" fill="#e7efff" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="318" y="124" font-size="17" font-weight="700" fill="#17150f">free filter</text>
-    <text x="446" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">02</text>
-    <text x="318" y="146" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">dedupe · 100% free</text>
+    <rect x="288" y="90" width="160" height="92" rx="10" fill="#e7efff" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="302" y="124" font-size="17" font-weight="700" fill="#17150f">free filter</text>
+    <text x="432" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">02</text>
+    <text x="302" y="147" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#4a4339">dedupe · 100% free</text>
 
-    <rect x="492" y="90" width="150" height="92" rx="10" fill="#ffefe4" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="508" y="124" font-size="17" font-weight="700" fill="#17150f">ranker</text>
-    <text x="626" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">03</text>
-    <text x="508" y="146" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">profile match · top 8</text>
+    <rect x="474" y="90" width="170" height="92" rx="10" fill="#ffefe4" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="488" y="124" font-size="17" font-weight="700" fill="#17150f">ranker</text>
+    <text x="628" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">03</text>
+    <text x="488" y="147" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#4a4339">profile match · top 8</text>
 
-    <rect x="672" y="90" width="170" height="92" rx="10" fill="#efeaff" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="688" y="124" font-size="17" font-weight="700" fill="#17150f">writer</text>
-    <text x="826" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">04</text>
-    <text x="688" y="146" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">gemini · hinglish 3-liner</text>
+    <rect x="670" y="90" width="200" height="92" rx="10" fill="#efeaff" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="684" y="124" font-size="17" font-weight="700" fill="#17150f">writer</text>
+    <text x="854" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">04</text>
+    <text x="684" y="147" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#4a4339">gemini · hinglish 3-liner</text>
 
-    <rect x="872" y="90" width="160" height="92" rx="10" fill="#ffe9f0" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="888" y="124" font-size="17" font-weight="700" fill="#17150f">approval desk</text>
-    <text x="1016" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">05</text>
-    <text x="888" y="146" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">add to plan · optional</text>
+    <rect x="896" y="90" width="175" height="92" rx="10" fill="#ffe9f0" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="910" y="124" font-size="17" font-weight="700" fill="#17150f">approval desk</text>
+    <text x="1055" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">05</text>
+    <text x="910" y="147" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#4a4339">add to plan · optional</text>
 
-    <rect x="1062" y="90" width="180" height="92" rx="10" fill="#fff4dd" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="1078" y="124" font-size="17" font-weight="700" fill="#17150f">deliver</text>
-    <text x="1226" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">06</text>
-    <text x="1078" y="146" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">feed + email digest</text>
+    <rect x="1097" y="90" width="160" height="92" rx="10" fill="#fff4dd" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="1111" y="124" font-size="17" font-weight="700" fill="#17150f">deliver</text>
+    <text x="1241" y="116" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#17150f" opacity="0.45">06</text>
+    <text x="1111" y="147" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#4a4339">feed + email digest</text>
   </g>
 
   <g stroke="#e0613e" stroke-width="1.6" marker-end="url(#arr)">
-    <line x1="277" y1="150" x2="295" y2="150"/>
-    <line x1="467" y1="150" x2="485" y2="150"/>
-    <line x1="647" y1="150" x2="665" y2="150"/>
-    <line x1="847" y1="150" x2="865" y2="150"/>
-    <line x1="1037" y1="150" x2="1055" y2="150"/>
+    <line x1="267" y1="150" x2="283" y2="150"/>
+    <line x1="453" y1="150" x2="469" y2="150"/>
+    <line x1="649" y1="150" x2="665" y2="150"/>
+    <line x1="875" y1="150" x2="891" y2="150"/>
+    <line x1="1076" y1="150" x2="1092" y2="150"/>
     <line x1="309" y1="306" x2="325" y2="306"/>
-    <line x1="1038" y1="306" x2="1055" y2="306"/>
+    <line x1="1038" y1="306" x2="1070" y2="306"/>
   </g>
 
   <!-- owner / cron lane -->
   <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
     <rect x="52" y="264" width="250" height="84" rx="10" fill="#ffe9f0" stroke="#17150f" stroke-opacity="0.14"/>
     <text x="68" y="296" font-size="16" font-weight="700" fill="#17150f">owner panel</text>
-    <text x="68" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">secret path · sha-256 key</text>
+    <text x="68" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#4a4339">secret path · sha-256 key</text>
 
     <rect x="332" y="264" width="210" height="84" rx="10" fill="#e4f4ec" stroke="#17150f" stroke-opacity="0.14"/>
     <text x="348" y="296" font-size="16" font-weight="700" fill="#17150f">cert library</text>
-    <text x="348" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">add link → gemini enrich</text>
+    <text x="348" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#4a4339">add link → gemini enrich</text>
 
     <rect x="862" y="264" width="170" height="84" rx="10" fill="#f1efe9" stroke="#17150f" stroke-opacity="0.14"/>
     <text x="878" y="296" font-size="16" font-weight="700" fill="#17150f">vercel cron</text>
-    <text x="878" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">03:30 utc · 9am ist</text>
+    <text x="878" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#4a4339">03:30 utc · 9am ist</text>
 
-    <rect x="1062" y="264" width="180" height="84" rx="10" fill="#e7efff" stroke="#17150f" stroke-opacity="0.14"/>
-    <text x="1078" y="296" font-size="16" font-weight="700" fill="#17150f">digest email</text>
-    <text x="1078" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#4a4339">resend · private</text>
+    <rect x="1077" y="264" width="180" height="84" rx="10" fill="#e7efff" stroke="#17150f" stroke-opacity="0.14"/>
+    <text x="1093" y="296" font-size="16" font-weight="700" fill="#17150f">digest email</text>
+    <text x="1093" y="318" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#4a4339">resend · private</text>
   </g>
 
-  <line x1="1152" y1="186" x2="1152" y2="258" stroke="#17150f" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="4 5" marker-end="url(#arrSoft)"/>
+  <line x1="1167" y1="186" x2="1167" y2="258" stroke="#17150f" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="4 5" marker-end="url(#arrSoft)"/>
 </svg>
