@@ -1,0 +1,45 @@
+node_modules
+.next
+out
+data
+.env
+.env.local
+.env.*
+!.env.example
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets & credentials
+secrets/
+secret/
+credentials/
+credentials.json
+secrets.json
+service-account.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# logs & local db
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# build output & coverage
+dist/
+build/
+coverage/
+*.bak
+*.old
